@@ -6,11 +6,11 @@
 
     
     <!-- Primary SEO -->
-    <title>Teleprompter Operators Wanted | Wyoming Teleprompter</title>
-    <meta name="description" content="Wyoming Teleprompter is hiring independent teleprompter operators in Cheyenne and Casper. Competitive day rates.">
+    <title>Join the Operator Network | Wyoming Teleprompter</title>
+    <meta name="description" content="Wyoming Teleprompter works with experienced independent teleprompter operators in Cheyenne and Casper.">
     <meta name="keywords" content="Wyoming teleprompter company, about Wyoming teleprompter, teleprompter services Wyoming, National Teleprompter network, Claduta Corp, professional teleprompting">
     <meta name="author" content="Wyoming Teleprompter - A Claduta Corp Company">
-    <meta name="robots" content="index, follow">
+    <meta name="robots" content="noindex, nofollow">
     <link rel="canonical" href="https://wyomingteleprompter.com/careers.html">
     
     <!-- Geographic Targeting -->
@@ -201,12 +201,13 @@
     
         .apply-form { margin-top: 1.5rem; display: grid; gap: 0.9rem; max-width: 640px; }
         .apply-form .row { display: grid; grid-template-columns: 1fr 1fr; gap: 0.9rem; }
-        .apply-form input, .apply-form textarea {
+        .apply-form input, .apply-form textarea, .apply-form select {
             width: 100%; padding: 0.85rem 1rem; font: inherit; font-size: 1rem;
             color: #fff; background: rgba(255,255,255,0.06);
             border: 1px solid rgba(255,255,255,0.18); border-radius: 6px;
         }
         .apply-form input::placeholder, .apply-form textarea::placeholder { color: rgba(255,255,255,0.5); }
+        .apply-form select option { color: #111; }
         .apply-form input:focus, .apply-form textarea:focus { outline: none; border-color: #F5B84C; }
         .apply-form textarea { min-height: 120px; resize: vertical; }
         .apply-form button {
@@ -283,14 +284,13 @@ hr{border-color:rgba(255,255,255,.08)}
     </nav>
 
     <header class="page-header">
-        <h1 class="page-title">Teleprompter Operators Wanted</h1>
-        <p class="page-subtitle">Own a rig? Run a clean show? We book the work, you run the room.</p>
+        <h1 class="page-title">Join the Operator Network</h1>
+        <p class="page-subtitle">Experienced operators with your own gear: join the National Teleprompter network.</p>
     </header>
 
     <main class="content">
         <h2>Who We're Looking For</h2>
-        <p>Wyoming Teleprompter is part of the National Teleprompter network — 25+ years, 1,000+ shows, one standard. We're building a bench of independent operators across Wyoming to cover corporate events, galas, conferences, political addresses and video shoots in Cheyenne and Casper.</p>
-        <p>This is subcontract work. We bring the client, the booking, the invoicing and the repeat business. You bring the gear, the software and the calm hands at 6:30am load-in.</p>
+        <p>Wyoming Teleprompter is part of the National Teleprompter network — 25+ years, 1,000+ shows, one standard. We work with experienced independent operators across Wyoming on corporate events, galas, conferences, political addresses and video shoots in Cheyenne and Casper.</p>
 
         <h2>What You Need</h2>
         <ul>
@@ -303,8 +303,8 @@ hr{border-color:rgba(255,255,255,.08)}
 
         <h2>What You Get</h2>
         <ul>
-            <li>Competitive day rates, paid per show — no chasing clients for money</li>
-            <li>Bookings sourced by us; you never have to sell</li>
+            <li>Competitive day rates, paid promptly</li>
+            <li>Steady bookings across corporate, political and video work</li>
             <li>Repeat work with corporate and production-company clients who come back year after year</li>
             <li>A national network behind you for multi-city and travel shows</li>
         </ul>
@@ -321,11 +321,25 @@ hr{border-color:rgba(255,255,255,.08)}
             </div>
             <div class="row">
                 <input type="tel" name="phone" placeholder="Phone" aria-label="Phone" required>
-                <input type="text" name="city" placeholder="Home city + how far you'll travel" aria-label="City and travel radius" required>
+                <input type="text" name="city" placeholder="Home city" aria-label="Home city" required>
             </div>
-            <textarea name="gear" placeholder="Gear list — prompter hardware, software, monitors" aria-label="Gear list" required></textarea>
+            <input type="text" name="states_covered" placeholder="States / cities you cover + how far you'll travel" aria-label="States and cities covered" required>
+            <div class="row">
+                <input type="text" name="rate_standard" placeholder="Day rate, standard (10 hr)" aria-label="Standard day rate" required>
+                <input type="text" name="rate_presidential" placeholder="Day rate, presidential" aria-label="Presidential day rate">
+            </div>
+            <div class="row">
+                <input type="text" name="rate_overtime" placeholder="Overtime rate per hour" aria-label="Overtime rate">
+                <input type="text" name="largest_screen" placeholder="Largest screen + high-bright?" aria-label="Largest monitor size and high-brightness">
+            </div>
+            <textarea name="gear" placeholder="Gear list: presidential glass, camera-mount, software, DSM/confidence feed" aria-label="Gear list" required></textarea>
+            <div class="row">
+                <select name="gl_insurance" aria-label="General liability insurance" required><option value="">$1M general liability insurance?</option><option>Yes</option><option>No</option></select>
+                <select name="w9" aria-label="W-9" required><option value="">Will provide a W-9?</option><option>Yes</option><option>No</option></select>
+            </div>
             <input type="text" name="credits" placeholder="Two recent credits, or a link to a reel" aria-label="Credits or reel">
             <textarea name="message" placeholder="Anything else we should know" aria-label="Message"></textarea>
+            <label style="display:flex;gap:.5rem;align-items:flex-start;margin:.5rem 0;font-size:.9rem;"><input type="checkbox" name="agree_sub_agreement" value="yes" required style="width:auto;margin-top:.2rem;"> I agree to sign the subcontractor agreement (includes a 12-month non-solicitation of clients).</label>
             <button type="submit">Send Application</button>
         </form>
         <p style="margin-top:1rem;">Prefer email? <a href="mailto:jason@floridateleprompter.com?subject=Operator%20Application">jason@floridateleprompter.com</a> · <a href="tel:727-623-2652">727-623-2652</a></p>
